@@ -5,7 +5,7 @@ A simple Python mathematics utility library.
 
 ## Installation
 
-pip install sifat-math-tools-sifat420
+pip install sifat-math-tools
 
 ## Features
 
