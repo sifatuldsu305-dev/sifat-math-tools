@@ -1,0 +1,17 @@
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sifat-math-tools-sifat420"
+version = "1.0.0"
+description = "A simple Python mathematics utility library"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "Sifat"}
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["sifat_math_tools"]
